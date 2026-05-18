@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="cssTabla/estilos.css">
+    <title>Tabla De Roles</title>
+</head>
+
+<body>
+
+    <form>
+
+        <center>
+            <h1>Registro Whitelist para Minecraft</h1>
+            <p>Revisa los roles disponibles y envía tu solicitud para entrar al servidor.</p>
+
+            <table border="1" class="tabla1">
+                <tr>
+                    <th>Rol en el servidor</th>
+                    <th>Permisos básicos</th>
+                    <th>Cupos disponibles</th>
+                </tr>
+            </table>
+
+            <table border="1" class="tabla2">
+
+                <tr>
+                    <td>Constructor</td>
+                    <td>Acceso a zona creativa, bloques infinitos de piedra.</td>
+                    <td>15</td>
+                </tr>
+
+                <tr>
+                    <td>Explorador</td>
+                    <td>Kit de inicio (Mapa, brújula, espada de hierro).</td>
+                    <td>Ilimitados</td>
+                </tr>
+
+                <tr>
+                    <td>Alquimista</td>
+                    <td>Acceso anticipado al nether, soporte para pociones.</td>
+                    <td>5</td>
+                </tr>
+
+            </table>
+
+        </center>
+
+            <br><br>
+            <hr>
+
+            <h2>Formulario de Solicitud</h2>
+            <label for="nombre">Nickname de Minecraft:</label><br></br>
+            <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="20" placeholder="Username"><br><br>
+
+            <label for="Correo">Correo Institucional:</label><br></br>
+            <input type="email" id="Correo" name="Correo" required pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" placeholder="correo@gmail.com"><br><br>
+
+            <label for="año">Año de Ingreso:</label><br></br>
+            <input type="text" id="año" name="año" required minlength="1" maxlength="4" placeholder="Ej: 2022"><br><br>
+
+            <label for="rol" class="Seleccion">Selecciona el rol que deseas:</label><br></br>
+            <select id="rol" name="rol" required>
+                <option value="">--Selecciona un rol--</option>
+                <option value="constructor">Constructor</option>
+                <option value="explorador">Explorador</option>
+                <option value="alquimista">Alquimista</option>
+            </select><br><br>
+
+            <input type="checkbox" id="acepto" name="acepto" required>
+            <label for="acepto">He leido y acepto las reglas del servidor (No griefing, no hacks)</label><br><br>
+
+            <input type="submit" value="Solicitar Acceso">
+
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="cssCalculadora/estilos.css">
+    <title>Calculadora</title>
+</head>
+<body>
+
+    <h1>Calcula tu edad</h1>
+    <button onclick="calcularEdad()">Haz Click Para Calcular</button>
+<script>
+    function calcularEdad() {
+        let anioNacimiento = prompt("¿En qué año naciste?");
+        let edad = 2026 - Number(anioNacimiento);
+        alert("Tu tienes aproximadamente " + edad + " años.");
+    }
+
+</script>
+
+</body>
+</html>
